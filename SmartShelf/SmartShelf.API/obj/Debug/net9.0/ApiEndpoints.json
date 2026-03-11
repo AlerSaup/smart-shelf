@@ -1,0 +1,277 @@
+[
+  {
+    "ContainingType": "SmartShelf.API.Controllers.CorridorController",
+    "Method": "GetByCompany",
+    "RelativePath": "api/Corridor/{companyId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.CorridorController",
+    "Method": "Create",
+    "RelativePath": "api/Corridor/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SmartShelf.API.DTOs.CreateCorridorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.CorridorController",
+    "Method": "Delete",
+    "RelativePath": "api/Corridor/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SmartShelf.API.DTOs.DeleteCorridorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.CorridorController",
+    "Method": "Update",
+    "RelativePath": "api/Corridor/update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SmartShelf.API.DTOs.UpdateCorridorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "GetById",
+    "RelativePath": "api/WarehouseShelf/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "companyId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "GetAllActive",
+    "RelativePath": "api/WarehouseShelf/all-active/{companyId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "AssignCorridor",
+    "RelativePath": "api/WarehouseShelf/assign-corridor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SmartShelf.API.DTOs.AssignCorridorDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "GetByCompany",
+    "RelativePath": "api/WarehouseShelf/by-company/{companyId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "search",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "zoneType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "corridorCode",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "GetByCorridor",
+    "RelativePath": "api/WarehouseShelf/by-corridor/{companyId}/{corridorCode}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyId",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "corridorCode",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "GetCorridors",
+    "RelativePath": "api/WarehouseShelf/corridors/{companyId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "Create",
+    "RelativePath": "api/WarehouseShelf/create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SmartShelf.API.DTOs.CreateWarehouseShelfDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "Delete",
+    "RelativePath": "api/WarehouseShelf/delete",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SmartShelf.API.DTOs.DeleteWarehouseShelfDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "GetSummary",
+    "RelativePath": "api/WarehouseShelf/summary/{companyId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "Update",
+    "RelativePath": "api/WarehouseShelf/update",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "SmartShelf.API.DTOs.UpdateWarehouseShelfDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SmartShelf.API.Controllers.WarehouseShelfController",
+    "Method": "GetZoneDistribution",
+    "RelativePath": "api/WarehouseShelf/zone-distribution/{companyId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "companyId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
